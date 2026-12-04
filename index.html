@@ -40,6 +40,13 @@
     </script>
 
     <style>
+
+        /* Phần môn học */
+        input[type="range"] {
+            height: 6px; /* Tăng độ dày của thanh trượt */
+            border-radius: 5px;
+        }
+
         /* Khóa chế độ Sáng không bị trình duyệt làm tối */
         html:not(.dark) {
             color-scheme: light !important;
@@ -638,7 +645,64 @@
                             Đam mê là động lực dài hạn giúp bạn vượt qua áp lực công việc. Hãy chọn <strong>ít nhất 1 lĩnh vực bạn cảm thấy hứng thú nhất</strong> (có thể chọn nhiều) và mô tả thêm sở thích riêng của bạn.
                         </p>
                     </div>
-
+                    
+                    <div class="mt-6 p-4 bg-gray-50 dark:bg-gray-800 rounded-lg border border-gray-200 dark:border-gray-700">
+                        <h3 class="text-lg font-semibold text-gray-800 dark:text-gray-200 mb-2">
+                            <i class="fa-solid fa-book-open text-blue-500 mr-2"></i>Mức độ yêu thích các môn học
+                        </h3>
+                        <p class="text-sm text-gray-600 dark:text-gray-400 mb-4">Đánh giá mức độ yêu thích của bạn với các môn học dưới đây (Từ 1: Rất ghét đến 5: Rất đam mê):</p>
+                        
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <!-- Toán học -->
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-800 dark:text-gray-200 mb-1">Toán học</label>
+                            <input type="range" id="subjectMath" min="1" max="5" value="3" class="w-full accent-blue-600 dark:accent-blue-400 cursor-pointer relative z-10">
+                            <div class="text-center text-sm mt-1 font-bold text-blue-700 dark:text-blue-400"><span id="valMath">3</span>/5</div>
+                        </div>
+                        <!-- Vật lý -->
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-800 dark:text-gray-200 mb-1">Vật lý</label>
+                            <input type="range" id="subjectPhysics" min="1" max="5" value="3" class="w-full accent-blue-600 dark:accent-blue-400 cursor-pointer relative z-10">
+                            <div class="text-center text-sm mt-1 font-bold text-blue-700 dark:text-blue-400"><span id="valPhysics">3</span>/5</div>
+                        </div>
+                        <!-- Hóa học -->
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-800 dark:text-gray-200 mb-1">Hóa học</label>
+                            <input type="range" id="subjectChemistry" min="1" max="5" value="3" class="w-full accent-blue-600 dark:accent-blue-400 cursor-pointer relative z-10">
+                            <div class="text-center text-sm mt-1 font-bold text-blue-700 dark:text-blue-400"><span id="valChemistry">3</span>/5</div>
+                        </div>
+                        <!-- Sinh học -->
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-800 dark:text-gray-200 mb-1">Sinh học</label>
+                            <input type="range" id="subjectBiology" min="1" max="5" value="3" class="w-full accent-blue-600 dark:accent-blue-400 cursor-pointer relative z-10">
+                            <div class="text-center text-sm mt-1 font-bold text-blue-700 dark:text-blue-400"><span id="valBiology">3</span>/5</div>
+                        </div>
+                        <!-- Ngữ văn -->
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-800 dark:text-gray-200 mb-1">Ngữ văn</label>
+                            <input type="range" id="subjectLiterature" min="1" max="5" value="3" class="w-full accent-blue-600 dark:accent-blue-400 cursor-pointer relative z-10">
+                            <div class="text-center text-sm mt-1 font-bold text-blue-700 dark:text-blue-400"><span id="valLiterature">3</span>/5</div>
+                        </div>
+                        <!-- Ngoại ngữ -->
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-800 dark:text-gray-200 mb-1">Ngoại ngữ (Tiếng Anh)</label>
+                            <input type="range" id="subjectEnglish" min="1" max="5" value="3" class="w-full accent-blue-600 dark:accent-blue-400 cursor-pointer relative z-10">
+                            <div class="text-center text-sm mt-1 font-bold text-blue-700 dark:text-blue-400"><span id="valEnglish">3</span>/5</div>
+                        </div>
+                        <!-- Khoa học xã hội -->
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-800 dark:text-gray-200 mb-1">Lịch sử / Địa lý</label>
+                            <input type="range" id="subjectSocial" min="1" max="5" value="3" class="w-full accent-blue-600 dark:accent-blue-400 cursor-pointer relative z-10">
+                            <div class="text-center text-sm mt-1 font-bold text-blue-700 dark:text-blue-400"><span id="valSocial">3</span>/5</div>
+                        </div>
+                        <!-- Nghệ thuật -->
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-800 dark:text-gray-200 mb-1">Mỹ thuật / Âm nhạc</label>
+                            <input type="range" id="subjectArt" min="1" max="5" value="3" class="w-full accent-blue-600 dark:accent-blue-400 cursor-pointer relative z-10">
+                            <div class="text-center text-sm mt-1 font-bold text-blue-700 dark:text-blue-400"><span id="valArt">3</span>/5</div>
+                        </div>
+                    </div>
+                </div>
                     <div id="interestSectionBox" class="p-3 sm:p-4 rounded-2xl border-2 border-transparent transition-all mb-6 -mx-3 sm:-mx-4">
                         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5" id="interestGrid">
                             <!-- Rendered via JS -->
@@ -785,7 +849,7 @@
                     <div class="max-w-3xl">
                         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 mb-2 flex items-center gap-2.5">
                             <i class="fa-solid fa-chart-line text-blue-600"></i>
-                            4. Xu hướng và Nhu cầu Thị trường Lao động
+                            4. Xu hướng và nhu cầu thị trường lao động
                         </h2>
                         <p class="text-slate-600 text-sm sm:text-base mb-6">
                             Giúp bạn định vị nghề nghiệp trước làn sóng Trí tuệ nhân tạo (AI), nhu cầu tuyển dụng và khu vực địa lý bạn dự định lập nghiệp.
@@ -867,7 +931,7 @@
                     <div class="max-w-3xl">
                         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 mb-2 flex items-center gap-2.5">
                             <i class="fa-solid fa-scale-balanced text-orange-500"></i>
-                            5. Bản chất Thực tế của Ngành nghề
+                            5. Bản chất thực tế của ngành nghề
                         </h2>
                         <p class="text-slate-600 text-sm sm:text-base mb-6">
                             Vượt qua vỏ bọc hào nhoáng bên ngoài, hãy cho biết mức độ chấp nhận của bạn đối với áp lực, thời gian làm việc và độ dài lộ trình đào tạo.
@@ -975,7 +1039,7 @@
                     <div class="max-w-3xl">
                         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 mb-2 flex items-center gap-2.5">
                             <i class="fa-solid fa-shield-halved text-teal-600"></i>
-                            6. Điều kiện Khách quan (Tài chính, Sức khỏe, Gia đình)
+                            6. Điều kiện khách quan
                         </h2>
                         <p class="text-slate-600 text-sm sm:text-base mb-6">
                             Một định hướng tốt phải khả thi với hoàn cảnh thực tại. Hệ thống sẽ điều chỉnh lộ trình học tập sao cho phù hợp nhất với nguồn lực của bạn.
@@ -1952,6 +2016,18 @@
             updateStepUI();
             startPixelIntro();
             initParticleCanvas();
+            
+            // Cập nhật số khi kéo thanh trượt môn học
+            const subjects = ['Math', 'Physics', 'Chemistry', 'Biology', 'Literature', 'English', 'Social', 'Art'];
+            subjects.forEach(sub => {
+                const input = document.getElementById('subject' + sub);
+                const display = document.getElementById('val' + sub);
+                if(input && display) {
+                    input.addEventListener('input', (e) => {
+                        display.textContent = e.target.value;
+                    });
+                }
+            });
 
             // Close sample dropdown when clicking outside
             document.addEventListener('click', function(e) {
@@ -2808,7 +2884,7 @@
         /* ==========================================================================
            7. THUẬT TOÁN CHẤM ĐIỂM & ĐỐI SÁNH ĐA CHIỀU (6-PILLAR MATCHING ENGINE)
            ========================================================================== */
-        function analyzeCareers() {
+       function analyzeCareers() {
             // Kiểm tra toàn bộ 6 bước trước khi phân tích
             for (let s = 1; s <= totalSteps; s++) {
                 if (!validateStepFields(s)) {
@@ -2819,8 +2895,19 @@
             }
             syncFormInputsToState();
 
-            const textLower = userState.passionText.toLowerCase();
-
+            // Sửa lỗi ở đây: Thêm dấu ? để an toàn nếu passionText bị null/undefined
+            const textLower = (userState.passionText || '').toLowerCase();
+            
+            // --- LẤY ĐIỂM 8 MÔN HỌC ---
+            const scoreMath = parseInt(document.getElementById('subjectMath').value) || 3;
+            const scorePhysics = parseInt(document.getElementById('subjectPhysics').value) || 3;
+            const scoreChemistry = parseInt(document.getElementById('subjectChemistry').value) || 3;
+            const scoreBiology = parseInt(document.getElementById('subjectBiology').value) || 3;
+            const scoreLiterature = parseInt(document.getElementById('subjectLiterature').value) || 3;
+            const scoreEnglish = parseInt(document.getElementById('subjectEnglish').value) || 3;
+            const scoreSocial = parseInt(document.getElementById('subjectSocial').value) || 3;
+            const scoreArt = parseInt(document.getElementById('subjectArt').value) || 3;
+            
             const scoredCareers = CAREERS_DB.map(career => {
                 let breakdown = {
                     interestScore: 0, // Max 22
@@ -2844,9 +2931,12 @@
                 }
 
                 // Quét từ khóa trong ô mô tả thêm
-                const matchedKeywords = career.keywords.filter(kw => textLower.includes(kw));
-                if (matchedKeywords.length > 0) {
-                    breakdown.interestScore = Math.min(22, breakdown.interestScore + Math.min(5, matchedKeywords.length * 2.5));
+                let matchedKeywords = [];
+                if (textLower) {
+                    matchedKeywords = career.keywords.filter(kw => textLower.includes(kw));
+                    if (matchedKeywords.length > 0) {
+                        breakdown.interestScore = Math.min(22, breakdown.interestScore + Math.min(5, matchedKeywords.length * 2.5));
+                    }
                 }
 
                 const interestNames = matchedInterests.map(id => INTEREST_OPTIONS.find(o => o.id === id)?.name).join(', ');
@@ -2871,6 +2961,25 @@
                 const softRatio = weightedSoftSum / maxSoftPossible;
                 breakdown.skillScore = Math.round((hardRatio * 15) + (softRatio * 11));
 
+                // --- CỘNG ĐIỂM THƯỞNG TỪ MÔN HỌC (BONUS) TỰ ĐỘNG THEO NGÀNH ---
+                let subjectBonus = 0;
+                const cat = career.category;
+                
+                if (cat.includes('Công nghệ') || cat.includes('Kỹ thuật') || cat.includes('Dữ liệu')) {
+                    subjectBonus = (scoreMath * 2 + scorePhysics * 1.5 + scoreEnglish * 1) / 4.5;
+                } else if (cat.includes('Y tế') || cat.includes('Khoa học Sự sống')) {
+                    subjectBonus = (scoreBiology * 2 + scoreChemistry * 2 + scoreMath * 1) / 5;
+                } else if (cat.includes('Kinh doanh') || cat.includes('Kinh tế') || cat.includes('Thương mại')) {
+                    subjectBonus = (scoreMath * 1.5 + scoreEnglish * 1.5 + scoreLiterature * 1) / 4;
+                } else if (cat.includes('Giáo dục') || cat.includes('Pháp luật') || cat.includes('Tâm lý') || cat.includes('Quản trị')) {
+                    subjectBonus = (scoreLiterature * 2 + scoreSocial * 2 + scoreEnglish * 1) / 5;
+                } else if (cat.includes('Sáng tạo') || cat.includes('Kiến trúc') || cat.includes('Truyền thông') || cat.includes('Dịch vụ')) {
+                    subjectBonus = (scoreArt * 2.5 + scoreLiterature * 1.5 + scoreEnglish * 1) / 5;
+                }
+                
+                // Quy đổi sang thang điểm 10 và cộng thẳng vào điểm Năng lực (Tối đa phần này là 26đ)
+                breakdown.skillScore = Math.min(26, breakdown.skillScore + Math.round(subjectBonus * 2));
+                
                 // Tìm kỹ năng nổi bật nhất phù hợp với nghề
                 let topMatchedSkills = [];
                 HARD_SKILLS.forEach(s => {
@@ -2933,7 +3042,6 @@
                 reasons.market = `Nhu cầu tuyển dụng ${career.marketDemand === 'high' ? 'rất cao' : 'ổn định'}, tương thích tốt với định hướng làm việc tại <strong>${getLocationLabel(userState.workLocation)}</strong>.`;
 
                 // --- 5. BẢN CHẤT THỰC TẾ CỦA NGÀNH (Max 12 điểm) ---
-                // Áp lực
                 if (userState.stressTolerance === 'high') {
                     breakdown.realityScore += 4;
                 } else if (userState.stressTolerance === 'medium') {
@@ -2942,14 +3050,12 @@
                     breakdown.realityScore += (career.stressLevel === 'high' ? 1 : 4);
                 }
 
-                // Tăng ca (OT)
                 if (career.overtime.includes(userState.overtimeReady)) {
                     breakdown.realityScore += 4;
                 } else {
                     breakdown.realityScore += 2;
                 }
 
-                // Thời gian học
                 if (career.studyDuration[0] === userState.studyDuration) {
                     breakdown.realityScore += 4;
                 } else if (career.studyDuration.includes(userState.studyDuration)) {
@@ -2961,21 +3067,18 @@
                 reasons.reality = `Lộ trình đào tạo và cường độ áp lực thực tế (${career.stressLevel === 'high' ? 'Cao' : 'Vừa phải'}) nằm trong ngưỡng bạn sẵn sàng đón nhận.`;
 
                 // --- 6. ĐIỀU KIỆN KHÁCH QUAN (Max 12 điểm) ---
-                // Tài chính
                 if (userState.financeLevel === 'low' && career.id === 'doctor_pharma') {
-                    breakdown.objectiveScore += 2; // Y khoa học dài và tốn kém hơn nếu tài chính thấp
+                    breakdown.objectiveScore += 2; 
                 } else {
                     breakdown.objectiveScore += 4;
                 }
 
-                // Sức khỏe
                 if (userState.healthStatus === 'limited' && career.healthReq === 'good') {
                     breakdown.objectiveScore += 1;
                 } else {
                     breakdown.objectiveScore += 4;
                 }
 
-                // Gia đình
                 if (userState.familySupport === 'safe') {
                     breakdown.objectiveScore += (career.familySafeScore >= 4 ? 4 : 2);
                 } else if (userState.familySupport === 'conflict') {
